@@ -1,0 +1,19 @@
+# Node modules
+shop-app/node_modules/
+
+# Build folders
+shop-app/build/
+shop-app/dist/
+
+# Environment files
+.env
+shop-app/.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
